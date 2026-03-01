@@ -1,0 +1,29 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@react95/icons": "^2.2.0",
+    "@types/node": "^25.3.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/styled-components": "^5.1.36",
+    "next": "^16.1.6",
+    "pb-minesweeper": "^1.0.7",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react95": "^4.0.0",
+    "styled-components": "^6.3.11",
+    "typescript": "^5.9.3"
+  }
+}
